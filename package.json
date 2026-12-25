@@ -1,0 +1,25 @@
+{
+  "name": "sunny-days-1998",
+  "version": "1.0.0",
+  "private": true,
+  "description": "晴时有你 · 1998，可旋转参观的温馨复古小家",
+  "type": "module",
+  "scripts": {
+    "dev": "node preview-server.mjs",
+    "build": "node build.mjs",
+    "dev:dream": "node preview-server.mjs --dream",
+    "build:dream": "node build.mjs --dream",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.9.0"
+  }
+}

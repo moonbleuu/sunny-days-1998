@@ -1,0 +1,141 @@
+{
+  "results": [
+    {
+      "name": "Initial 3D scene rendered",
+      "passed": true
+    },
+    {
+      "name": "Desktop has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Night atmosphere",
+      "passed": true
+    },
+    {
+      "name": "Rain atmosphere and animation",
+      "passed": true
+    },
+    {
+      "name": "沙发时光02 camera focus",
+      "passed": true
+    },
+    {
+      "name": "小小厨房03 camera focus",
+      "passed": true
+    },
+    {
+      "name": "碎花好梦04 camera focus",
+      "passed": true
+    },
+    {
+      "name": "花开阳台05 camera focus",
+      "passed": true
+    },
+    {
+      "name": "Reset view",
+      "passed": true
+    },
+    {
+      "name": "Keyboard rotates geometry",
+      "passed": true
+    },
+    {
+      "name": "Pointer drag rotates geometry",
+      "passed": true
+    },
+    {
+      "name": "Tea produces animated steam",
+      "passed": true
+    },
+    {
+      "name": "Tea toggles off",
+      "passed": true
+    },
+    {
+      "name": "Lights toggle off",
+      "passed": true
+    },
+    {
+      "name": "Lights toggle on",
+      "passed": true
+    },
+    {
+      "name": "Television toggles on",
+      "passed": true
+    },
+    {
+      "name": "Watering flowers",
+      "passed": true
+    },
+    {
+      "name": "Cat interaction",
+      "passed": true
+    },
+    {
+      "name": "Letter opens",
+      "passed": true
+    },
+    {
+      "name": "Escape closes letter",
+      "passed": true
+    },
+    {
+      "name": "Original audio starts with user gesture",
+      "passed": true
+    },
+    {
+      "name": "Audio pauses",
+      "passed": true
+    },
+    {
+      "name": "All seven interactive moments collected",
+      "passed": true
+    },
+    {
+      "name": "Immersive mode",
+      "passed": true
+    },
+    {
+      "name": "Help opens",
+      "passed": true
+    },
+    {
+      "name": "Preferences persist after reload",
+      "passed": true
+    },
+    {
+      "name": "Mobile has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Mobile room navigation",
+      "passed": true
+    },
+    {
+      "name": "Mobile letter dialog fits viewport",
+      "passed": true
+    },
+    {
+      "name": "Standalone HTML opens directly from disk",
+      "passed": true
+    },
+    {
+      "name": "Offline interactions work",
+      "passed": true
+    },
+    {
+      "name": "Standalone has no network dependencies",
+      "passed": true
+    },
+    {
+      "name": "Narrow mobile has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser errors",
+      "passed": true
+    }
+  ],
+  "failures": []
+}
